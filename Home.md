@@ -9,12 +9,12 @@
 *   !dab            Makes the bot dab. <strong>Syntax</strong> : !dab 
 *   !hype           Hypes you up. <strong>Syntax</strong> : !hype 
 *   !killhype       Kills hype. <strong>Syntax</strong> : !killhype 
-*   !clap           Turns message into meme. <strong>Syntax</strong> : !clap message 
+*   !clap           Turns message into 👏 meme. <strong>Syntax</strong> : !clap message 
 *   !stats          Gets CSGO stats from steamuser. <strong>Syntax</strong> : !stats steamName  
 *   !pic            Gets random picture from imgur. <strong>Syntax</strong> : !pic 
 *   !meme           Gets random meme from imgur. <strong>Syntax</strong> : !meme 
 *   !red            Gets a random post from a subreddit.<strong>Syntax</strong> : red subredditName
-*   !risky          Random NSFW post from reddit. <strong>Syntax</strong> : !risky 
+*   !risky          Random NSFW post from reddit into a seperate channel. <strong>Syntax</strong> : !risky 
 *   !game           Declares intention to play to @everyone. <strong>Syntax</strong> : !game nameOfGame
 *   !twitch         Name of a twitch streamer into link. <strong>Syntax</strong> : !twitch streamerName
 *   !drop           Random drop location in PUBG/Fortnite. <strong>Syntax</strong> : !drop erangel/miramar
@@ -26,7 +26,7 @@
 *   !bleep          Writes "bloop" within 15 minutes. <strong>Syntax</strong> : !faggot 
 *   !temp           Gets the temperature. <strong>Syntax</strong> : !temp 
 *   !ebay           Gets ebay listings. <strong>Syntax</strong> : !red cup 1 5 | Will get cheapest cup between 1$ and 5$
-*   !what           Lookup a meaning of word <strong>Syntax</strong> : !what _word_ 
+*   !what           Lookup a meaning of word in your own dictionary <strong>Syntax</strong> : !what _word_ 
 *   !dictionary     Lists all entries in the dictionary <strong>Syntax</strong> : !dictionary
 *   !dictionary_add You can add a word and its definition into the dictionary and people will vote on it, if it has more than 3 👍 emotes it will be added, if it gets 3 👎 it will get deleted from the entry <strong>Syntax</strong> : !dictionary_add word blahblah definition blah blah
 *   !reply          You can now reply to specific messages <strong>Syntax</strong> : !reply message_ID Your response
