@@ -17,7 +17,7 @@
 *   !risky          Random NSFW post from reddit into a seperate channel. <strong>Syntax</strong> : !risky 
 *   !game           Declares intention to play to @everyone. <strong>Syntax</strong> : !game nameOfGame
 *   !twitch         Name of a twitch streamer into link. <strong>Syntax</strong> : !twitch streamerName
-*   !drop           Random drop location in PUBG/Fortnite. <strong>Syntax</strong> : !drop erangel/miramar
+*   !drop           Random drop location in PUBG/Fortnite. <strong>Syntax</strong> : !drop erangel/miramar/fortnite
 *   !guard          Random quote from guards in Skyrim. <strong>Syntax</strong> : !guard 
 *   !afk            Declares you afk in chat. <strong>Syntax</strong> : !afk name 
 *   !mock           Turns text into SpongeBob mock text. <strong>Syntax</strong> : !mock text 
